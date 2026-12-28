@@ -1,0 +1,164 @@
+{
+  "router": "gpu",
+  "board": "placed_2layer_Fkeepout/loop.kicad_pcb",
+  "clean_pass": true,
+  "unrouted": 0,
+  "drv": 0,
+  "output": "out\\best\\loop.kicad_pcb",
+  "kicad_cli": {
+    "version": "10.0.6",
+    "unconnected": 0,
+    "errors": 1,
+    "by_type": {
+      "courtyards_overlap": 1,
+      "lib_footprint_mismatch": 21,
+      "silk_overlap": 22,
+      "silk_over_copper": 16
+    },
+    "routing_errors": 0,
+    "new_by_type": {},
+    "routing_by_type": {},
+    "input_checked": true
+  },
+  "fab": null,
+  "result": {
+    "ok": true,
+    "message": "All connections routed, no design-rule errors from the routing. KiCad still reports 1 error(s) the input board already had: check them before ordering."
+  },
+  "rule_audit": {
+    "custom_rules": [],
+    "backend": "gpu",
+    "copper_layers": 2,
+    "outer_copper_mm": null,
+    "assumptions": [],
+    "fab": null,
+    "project_present": true,
+    "project_minima_mm": {
+      "min_clearance": 0.4,
+      "min_track_width": 0.4,
+      "min_through_hole_diameter": 0.6,
+      "min_copper_edge_clearance": 0.5,
+      "min_hole_clearance": 0.25,
+      "min_hole_to_hole": 0.5,
+      "min_via_annular_width": 0.2,
+      "min_via_diameter": 0.8
+    },
+    "net_classes": [
+      {
+        "name": "Default",
+        "clearance": 0.5,
+        "track_width": 0.8,
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2
+      },
+      {
+        "name": "HT",
+        "clearance": 1.5,
+        "track_width": 0.8,
+        "via_diameter": 1.2,
+        "via_drill": 0.6,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2
+      }
+    ],
+    "search_mm": {
+      "clearance": 0.5,
+      "edge_clearance": 0.5,
+      "hole_to_hole": 0.5,
+      "hole_clearance": 0.25,
+      "track": 0.4,
+      "neck": 0.4,
+      "via_diameter": 1.2,
+      "via_drill": 0.6,
+      "pth_clearance": 0.0,
+      "default_width_target": 0.8
+    },
+    "nets": {
+      "DRN": {
+        "classes": [
+          "HT"
+        ],
+        "clearance_mm": 1.5,
+        "via_mm": [
+          1.2,
+          0.6
+        ],
+        "pad_clearance_mm": 1.5,
+        "class_width_target_mm": null,
+        "layer_max_mm": {}
+      },
+      "LRAIL": {
+        "classes": [
+          "HT"
+        ],
+        "clearance_mm": 1.5,
+        "via_mm": [
+          1.2,
+          0.6
+        ],
+        "pad_clearance_mm": 1.5,
+        "class_width_target_mm": null,
+        "layer_max_mm": {}
+      },
+      "MID": {
+        "classes": [
+          "HT"
+        ],
+        "clearance_mm": 1.5,
+        "via_mm": [
+          1.2,
+          0.6
+        ],
+        "pad_clearance_mm": 1.5,
+        "class_width_target_mm": null,
+        "layer_max_mm": {}
+      },
+      "RAIL": {
+        "classes": [
+          "HT"
+        ],
+        "clearance_mm": 1.5,
+        "via_mm": [
+          1.2,
+          0.6
+        ],
+        "pad_clearance_mm": 1.5,
+        "class_width_target_mm": null,
+        "layer_max_mm": {}
+      },
+      "S5IN": {
+        "classes": [
+          "HT"
+        ],
+        "clearance_mm": 1.5,
+        "via_mm": [
+          1.2,
+          0.6
+        ],
+        "pad_clearance_mm": 1.5,
+        "class_width_target_mm": null,
+        "layer_max_mm": {}
+      }
+    }
+  },
+  "skipped_rules": [
+    "Default track width 0.8 mm: used where it fits, 0.4 mm where it does not"
+  ],
+  "timing_s": {
+    "setup": 0.281,
+    "route_and_repair": 6.672,
+    "write": 0.047,
+    "verify_and_score": 16.422
+  },
+  "total_s": 23.422,
+  "connected": true,
+  "router_clean": true,
+  "board_clean": false,
+  "fab_ok": true,
+  "checks": {
+    "kicad_cli": "failed",
+    "fab": "disabled"
+  }
+}
