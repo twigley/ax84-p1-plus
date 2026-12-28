@@ -1,0 +1,7 @@
+# IPC-2221B table B2 clearance for the nets that see the preamp HT (up to 300 V)
+nets:
+  "RAIL":  {voltage_v: 300}
+  "LRAIL": {voltage_v: 300}
+  "DRN":   {voltage_v: 300}
+  "MID":   {voltage_v: 300}
+  "S5IN":  {voltage_v: 300}
