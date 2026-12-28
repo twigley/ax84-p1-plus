@@ -9,7 +9,7 @@
     "meta": {"version": 3},
     "netclass_assignments": null,
     "netclass_patterns": [
-      {"netclass": "HT", "pattern": "RAIL"}, {"netclass": "HT", "pattern": "LRAIL"}, {"netclass": "HT", "pattern": "DRN"}, {"netclass": "HT", "pattern": "MID"}, {"netclass": "HT", "pattern": "S5IN"}
+      {"netclass": "HT", "pattern": "RAIL"}, {"netclass": "HT", "pattern": "LRAIL"}, {"netclass": "HT", "pattern": "DRN"}, {"netclass": "HT", "pattern": "MID"}
     ]
   },
   "sheets": [], "text_variables": {}

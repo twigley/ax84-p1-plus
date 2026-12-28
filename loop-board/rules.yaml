@@ -4,4 +4,3 @@ nets:
   "LRAIL": {voltage_v: 300}
   "DRN":   {voltage_v: 300}
   "MID":   {voltage_v: 300}
-  "S5IN":  {voltage_v: 300}
